@@ -1,0 +1,13 @@
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# props
+*.env
+public/uploads
+*.lock
+vendor
+public/css/icons

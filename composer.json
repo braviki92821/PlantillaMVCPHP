@@ -1,0 +1,12 @@
+{
+    "autoload": {
+        "psr-4": {
+            "Controllers\\": "./app/controllers",
+            "Model\\": "./app/models",
+            "Routes\\": "./app/routes"
+        }
+    },
+    "require": {
+        "vlucas/phpdotenv": "*"
+    }
+}
