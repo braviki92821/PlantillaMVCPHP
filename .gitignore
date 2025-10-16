@@ -7,7 +7,7 @@
 
 # props
 *.env
-public/uploads
+public/uploads/*
 *.lock
 vendor
 public/css/icons

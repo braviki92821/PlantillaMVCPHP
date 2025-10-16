@@ -3,10 +3,12 @@
         "psr-4": {
             "Controllers\\": "./app/controllers",
             "Model\\": "./app/models",
-            "Routes\\": "./app/routes"
+            "Routes\\": "./app/routes",
+            "Helpers\\":"./app/helpers"
         }
     },
     "require": {
-        "vlucas/phpdotenv": "*"
+        "vlucas/phpdotenv": "*",
+        "phpmailer/phpmailer": "^7.0"
     }
 }
